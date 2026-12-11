@@ -1,5 +1,5 @@
-Recent Computer Engineering graduate from York University, now pursuing a Master of Engineering in Software Engineering at Ontario Tech University. I enjoy building full-stack applications and solving technical challenges from the ground up.
+Computer Engineering graduate from York University and System Software Engineer at Ciena, working on optical networking systems and next-generation photonic technologies.
 
-Skilled in JavaScript, Java, C, Python, with growing experience in React, Spring Boot, and CI/CD workflows. Always open to collaborating on real-world projects or contributing to open-source tools.
+Experienced in C, C++, Python, Linux, embedded systems, and software testing, with hands-on experience in feature development, hardware/software integration, automation, and system-level debugging.
 
-When I'm not coding, you’ll find me on the soccer field or exploring new cafes.
+Passionate about building reliable software, solving complex engineering problems, and working at the intersection of software and hardware. Always open to collaborating on interesting engineering projects and contributing to open-source development.
